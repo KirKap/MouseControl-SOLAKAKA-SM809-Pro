@@ -1,0 +1,14 @@
+# Build and test output
+/artifacts/
+/MouseControl/MouseControl.exe
+/*.zip
+
+# Local runtime state
+/MouseControl/Config/
+/MouseControl/Driver/
+
+# IDE and user files
+/.vs/
+*.user
+Thumbs.db
+desktop.ini

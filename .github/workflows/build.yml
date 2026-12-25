@@ -1,0 +1,30 @@
+name: Build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Test
+        shell: powershell
+        run: .\build.ps1 -Test
+
+      - name: Package
+        shell: powershell
+        run: .\build.ps1 -Package
+
+      - name: Upload portable package
+        uses: actions/upload-artifact@v4
+        with:
+          name: MouseControl-portable
+          path: MouseControl-portable.zip
+          if-no-files-found: error

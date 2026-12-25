@@ -1,0 +1,6 @@
+Language: CSharp
+BasedOnStyle: Microsoft
+ColumnLimit: 118
+IndentWidth: 4
+AllowShortFunctionsOnASingleLine: Inline
+BreakBeforeBraces: Allman
