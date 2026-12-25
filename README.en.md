@@ -16,7 +16,15 @@ Independent portable utility for Windows x64 built with .NET Framework 4.8 and W
 
 Portable archive: [MouseControl-portable.zip](https://github.com/KirKap/MouseControl-SOLAKAKA-SM809-Pro/releases/latest/download/MouseControl-portable.zip) in [Releases](https://github.com/KirKap/MouseControl-SOLAKAKA-SM809-Pro/releases/latest). Extract it to a writable folder and run `MouseControl.exe`. No installation, account or administrator rights are required. Source snapshots are included in the automatic release archives.
 
-Videos: [interface overview · 1920 × 1142 · 60 fps](docs/media/showcase-60fps.mp4) · [rotation with both right grips](docs/media/turn-grips-60fps.mp4)
+## Videos
+
+https://github.com/user-attachments/assets/7ece1aa9-e068-4c92-94b8-8e5eaf033c4f
+
+*Interface overview · 1920 × 1142 · 60 fps*
+
+https://github.com/user-attachments/assets/3b30b394-4dd7-42aa-bb0c-365a6334268a
+
+*Rotation with both right grips*
 
 ## Screenshots
 

@@ -16,7 +16,15 @@
 
 Готовый архив: [MouseControl-portable.zip](https://github.com/KirKap/MouseControl-SOLAKAKA-SM809-Pro/releases/latest/download/MouseControl-portable.zip) в разделе [Releases](https://github.com/KirKap/MouseControl-SOLAKAKA-SM809-Pro/releases/latest). Распакуйте его в папку с правами записи и запустите `MouseControl.exe`. Установка, учётная запись и права администратора не требуются. Исходники входят в автоматические архивы релиза.
 
-Видео: [обзор интерфейса · 1920 × 1142 · 60 кадров/с](docs/media/showcase-60fps.mp4) · [поворот мыши с обеими правыми накладками](docs/media/turn-grips-60fps.mp4)
+## Видео
+
+https://github.com/user-attachments/assets/7ece1aa9-e068-4c92-94b8-8e5eaf033c4f
+
+*Обзор интерфейса · 1920 × 1142 · 60 кадров/с*
+
+https://github.com/user-attachments/assets/3b30b394-4dd7-42aa-bb0c-365a6334268a
+
+*Поворот мыши с обеими правыми накладками*
 
 ## Скриншоты
 

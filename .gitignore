@@ -2,6 +2,7 @@
 /artifacts/
 /MouseControl/MouseControl.exe
 /*.zip
+/docs/media/*.mp4
 
 # Local runtime state
 /MouseControl/Config/
